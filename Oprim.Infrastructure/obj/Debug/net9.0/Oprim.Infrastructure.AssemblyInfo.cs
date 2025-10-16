@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Oprim.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc45010c5ddca4906ffb4b53b349c9ca87d167a1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aabdd641c227207ad200a3af65676f8b0b7e7a63")]
 [assembly: System.Reflection.AssemblyProductAttribute("Oprim.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Oprim.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
